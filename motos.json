@@ -1,0 +1,29 @@
+[
+  {
+    "id": "1",
+    "marca": "Yamaha",
+    "modelo": "MT-03",
+    "precioInicial": 28000000,
+    "kilometraje": 12000,
+    "llantasParaCambio": false,
+    "imagen": "https://images.unsplash.com/photo-1568772585407-9361f9bf3a87?q=80&w=400"
+  },
+  {
+    "id": "2",
+    "marca": "Suzuki",
+    "modelo": "Gixxer 250",
+    "precioInicial": 16000000,
+    "kilometraje": 55000,
+    "llantasParaCambio": true,
+    "imagen": "https://images.unsplash.com/photo-1558981806-ec527fa84c39?q=80&w=400"
+  },
+  {
+    "id": "3",
+    "marca": "KTM",
+    "modelo": "Duke 390",
+    "precioInicial": 25000000,
+    "kilometraje": 6000,
+    "llantasParaCambio": true,
+    "imagen": "https://images.unsplash.com/photo-1599819811279-d5ad9cccf838?q=80&w=400"
+  }
+]
