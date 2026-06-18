@@ -1,0 +1,15 @@
+version: '3.8'
+
+services:
+  react-native-app:
+    image: node:20-alpine
+    container_name: react_native_container
+    volumes:
+      - .:/app
+    working_dir: /app
+    ports:
+      - "8081:8081" 
+      - "19000:19000"
+    tty: true
+    stdin_open: true
+    command: sh
